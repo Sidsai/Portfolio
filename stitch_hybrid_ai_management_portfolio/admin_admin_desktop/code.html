@@ -1,0 +1,507 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>/admin — G. Sai Siddharth Portfolio CMS</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#111314',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#A62C37',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#576062',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DBE4E6',
+        'light-on-secondary-container': '#111314',
+        'light-tertiary': '#004C42',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#006659',
+        'light-on-tertiary-container': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9FA',
+        'light-on-background': '#1A1C1D',
+        'light-surface': '#F9F9FA',
+        'light-surface-dim': '#DADADB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3F4',
+        'light-surface-container': '#EEEEEF',
+        'light-surface-container-high': '#E8E8E9',
+        'light-surface-container-highest': '#E2E2E3',
+        'light-on-surface': '#1A1C1D',
+        'light-surface-variant': '#DBE4E6',
+        'light-on-surface-variant': '#2F3132',
+        'light-outline': '#111314',
+        'light-outline-variant': '#111314',
+        'light-inverse-surface': '#111314',
+        'light-inverse-on-surface': '#F1F0F2',
+        'light-inverse-primary': '#FFB3B3',
+        'dark-primary': '#FFB3B3',
+        'dark-on-primary': '#680014',
+        'dark-primary-container': '#A62C37',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#BFC8CA',
+        'dark-on-secondary': '#293234',
+        'dark-secondary-container': '#424B4C',
+        'dark-on-secondary-container': '#FFFFFF',
+        'dark-tertiary': '#86D5C5',
+        'dark-on-tertiary': '#003730',
+        'dark-tertiary-container': '#006659',
+        'dark-on-tertiary-container': '#FFFFFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121415',
+        'dark-on-background': '#E2E2E3',
+        'dark-surface': '#121415',
+        'dark-surface-dim': '#121415',
+        'dark-surface-bright': '#38393A',
+        'dark-surface-container-lowest': '#0C0E0F',
+        'dark-surface-container-low': '#1A1C1D',
+        'dark-surface-container': '#1E2021',
+        'dark-surface-container-high': '#282A2B',
+        'dark-surface-container-highest': '#333536',
+        'dark-on-surface': '#E2E2E3',
+        'dark-surface-variant': '#2F3132',
+        'dark-on-surface-variant': '#DADADB',
+        'dark-outline': '#F9F9FA',
+        'dark-outline-variant': '#F9F9FA',
+        'dark-inverse-surface': '#E2E2E3',
+        'dark-inverse-on-surface': '#111314',
+        'dark-inverse-primary': '#A62C37',
+      },
+      borderRadius: {
+        'sm': '0px',
+        'DEFAULT': '0px',
+        'md': '0px',
+        'lg': '0px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'section-mobile': '32px',
+        'page-margin': '24px',
+        'page-margin-mobile': '16px',
+      },
+      fontFamily: {
+        'display': ['"Climate Crisis"', 'sans-serif'],
+        'headline': ['"Geist"', 'sans-serif'],
+        'title': ['"Geist"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '180ms',
+        'surface-exit': '120ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-exit': 'ease-in',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Climate+Crisis&amp;family=Geist+Mono:wght@400;500;600;700&amp;family=Geist:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .brutal-box { box-shadow: 4px 4px 0 0 #111314; }
+    .brutal-btn {
+      box-shadow: 3px 3px 0 0 #111314;
+      transition: transform 120ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 120ms cubic-bezier(0.22, 1, 0.36, 1), background-color 120ms ease;
+    }
+    .brutal-btn:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 0 #111314; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Admin Bar -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b-2 border-light-outline">
+      <div class="max-w-6xl mx-auto px-page-margin py-3.5 flex items-center justify-between gap-6">
+        <div class="flex items-center gap-3">
+          <span class="px-2 py-0.5 bg-light-primary-container text-light-on-primary-container border border-light-outline font-label text-label-md uppercase">/ADMIN</span>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary uppercase">G. SAI SIDDHARTH · PORTFOLIO CMS</span>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <span id="auth-status-badge" data-design-text-token="label-md" class="px-2.5 py-1 bg-light-secondary-container text-light-on-secondary-container border border-light-outline font-label text-label-md uppercase">
+            LOCKED
+          </span>
+          <button id="signout-btn" hidden type="button" onclick="lockAdmin()" class="brutal-btn inline-flex items-center gap-1.5 px-3.5 py-1.5 bg-light-surface-container-lowest text-light-primary border-2 border-light-outline font-label text-label-md uppercase">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">lock</span>
+            <span>Lock Admin</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-6xl w-full mx-auto px-page-margin py-section flex flex-col justify-center">
+
+      <!-- STEP 1: LOGIN GATE -->
+      <section id="admin-login-view" class="max-w-md w-full mx-auto brutal-box bg-light-surface-container-lowest border-2 border-light-outline flex flex-col">
+        <div class="p-6 bg-light-primary-container text-light-on-primary-container border-b-2 border-light-outline flex items-center justify-between">
+          <div class="flex flex-col gap-1">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase">AUTH GATE // PROTECTED</span>
+            <h1 data-design-text-token="headline-md" class="font-headline text-headline-md uppercase">Admin Sign In</h1>
+          </div>
+          <span class="material-symbols-outlined text-headline-lg shrink-0" aria-hidden="true">admin_panel_settings</span>
+        </div>
+
+        <form onsubmit="handleAdminLogin(event)" class="p-6 flex flex-col gap-5">
+          <div class="flex flex-col gap-1.5">
+            <label for="admin-email" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface uppercase">Admin Email</label>
+            <input id="admin-email" type="email" required value="sid78002@gmail.com" class="w-full px-3.5 py-2.5 bg-light-surface-container-low border-2 border-light-outline font-body text-body-md text-light-on-surface focus:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus:bg-light-surface-container-lowest">
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="admin-password" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface uppercase">Passcode</label>
+            <div class="flex items-stretch">
+              <input id="admin-password" type="password" required placeholder="Enter admin passcode" value="siddharth2026" class="flex-1 px-3.5 py-2.5 bg-light-surface-container-low border-2 border-light-outline font-label text-body-md text-light-on-surface focus:outline-none focus:bg-light-surface-container-lowest">
+              <button type="button" onclick="togglePassVisibility()" aria-label="Toggle passcode visibility" class="px-3 bg-light-secondary-container text-light-on-secondary-container border-y-2 border-r-2 border-light-outline inline-flex items-center justify-center">
+                <span id="pass-eye" class="material-symbols-outlined text-title-md" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Demo passcode prefilled: siddharth2026</span>
+          </div>
+
+          <div id="login-error" hidden class="px-3 py-2 bg-light-error-container text-light-on-error-container border-2 border-light-outline font-label text-label-md">
+            Enter a valid email and passcode to unlock.
+          </div>
+
+          <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="brutal-btn w-full inline-flex items-center justify-center gap-2 px-5 py-3 bg-light-primary text-light-on-primary border-2 border-light-outline font-label text-label-lg uppercase">
+            <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">lock_open</span>
+            <span data-design-text-token="label-lg">Unlock Portfolio Editor</span>
+          </button>
+        </form>
+      </section>
+
+      <!-- STEP 2: PORTFOLIO EDITOR -->
+      <section id="admin-editor-view" hidden class="flex flex-col gap-gutter-lg">
+
+        <!-- Header + Save Bar -->
+        <div class="flex items-center justify-between gap-4 pb-4 border-b-2 border-light-outline">
+          <div class="flex flex-col gap-1">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary-container uppercase">AUTHENTICATED SESSION // LIVE CONTROLS</span>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface uppercase">Portfolio Content &amp; Feature Controls</h1>
+          </div>
+          <div class="flex items-center gap-3">
+            <button type="button" onclick="resetPortfolioDefaults()" class="brutal-btn px-4 py-2 bg-light-surface-container-lowest text-light-primary border-2 border-light-outline font-label text-label-lg uppercase">
+              Reset Defaults
+            </button>
+            <button id="save-cms-btn" type="button" onclick="savePortfolioState()" class="brutal-btn inline-flex items-center gap-2 px-5 py-2 bg-light-primary-container text-light-on-primary-container border-2 border-light-outline font-label text-label-lg uppercase">
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">save</span>
+              <span data-design-text-token="label-lg">Save Changes</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Game On / Off Feature Control -->
+        <div class="brutal-box p-6 bg-light-secondary-container border-2 border-light-outline flex items-center justify-between gap-6">
+          <div class="flex flex-col gap-1.5">
+            <div class="flex items-center gap-2.5">
+              <span data-design-text-token="label-md" class="px-2 py-0.5 bg-light-primary text-light-on-primary font-label text-label-md uppercase">FEATURE FLAG</span>
+              <span id="game-flag-badge" data-design-text-token="label-md" class="px-2 py-0.5 bg-light-primary-container text-light-on-primary-container border border-light-outline font-label text-label-md uppercase">GAME: ON</span>
+            </div>
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-secondary-container uppercase">Release Triage Mini-Game (&#34;Ship or Block?&#34;)</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Toggle the interactive 6-ticket QA &amp; release sign-off game on or off across both desktop and mobile portfolio screens.
+            </p>
+          </div>
+
+          <button id="game-toggle-btn" type="button" role="switch" aria-checked="true" onclick="toggleGameFeature()" class="brutal-btn shrink-0 inline-flex items-center gap-3 px-5 py-3 bg-light-primary-container text-light-on-primary-container border-2 border-light-outline font-label text-label-lg uppercase">
+            <span id="game-toggle-icon" class="material-symbols-outlined text-title-lg shrink-0" aria-hidden="true">sports_esports</span>
+            <span id="game-toggle-label" data-design-text-token="label-lg">Game ON</span>
+          </button>
+        </div>
+
+        <!-- 50/50 Management + Tech Editors -->
+        <div class="grid grid-cols-12 gap-gutter-lg items-stretch">
+          <!-- Hero Masthead Editor -->
+          <div class="col-span-12 brutal-box p-6 bg-light-surface-container-lowest border-2 border-light-outline flex flex-col gap-4">
+            <span data-design-text-token="label-md" class="self-start px-2 py-0.5 bg-light-inverse-surface text-light-inverse-on-surface font-label text-label-md uppercase">HERO MASTHEAD</span>
+            <div class="grid grid-cols-2 gap-4">
+              <div class="flex flex-col gap-1.5">
+                <label for="edit-headline" data-design-text-token="label-md" class="font-label text-label-md uppercase">Display Headline</label>
+                <input id="edit-headline" type="text" value="SHIPPING CODE. LEADING RELEASES." class="w-full px-3 py-2 bg-light-surface-container-low border-2 border-light-outline font-body text-body-md">
+              </div>
+              <div class="flex flex-col gap-1.5">
+                <label for="edit-subhead" data-design-text-token="label-md" class="font-label text-label-md uppercase">Role Split Tagline</label>
+                <input id="edit-subhead" type="text" value="50% Product &amp; Delivery Management, 50% AI &amp; Backend Engineering." class="w-full px-3 py-2 bg-light-surface-container-low border-2 border-light-outline font-body text-body-md">
+              </div>
+            </div>
+          </div>
+
+          <!-- Track A: Management Editor -->
+          <div class="col-span-6 brutal-box p-6 bg-light-surface-container-lowest border-2 border-light-outline flex flex-col gap-4">
+            <span data-design-text-token="label-md" class="self-start px-2 py-0.5 bg-light-primary-container text-light-on-primary-container border border-light-outline font-label text-label-md uppercase">TRACK A // MANAGEMENT</span>
+            <div class="flex flex-col gap-1.5">
+              <label for="edit-mgmt-title" data-design-text-token="label-md" class="font-label text-label-md uppercase">Company &amp; Client</label>
+              <input id="edit-mgmt-title" type="text" value="Wipro Limited · Client: Apple Inc." class="w-full px-3 py-2 bg-light-surface-container-low border-2 border-light-outline font-body text-body-md">
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <label for="edit-mgmt-bullets" data-design-text-token="label-md" class="font-label text-label-md uppercase">Leadership Highlights</label>
+              <textarea id="edit-mgmt-bullets" rows="4" class="w-full px-3 py-2 bg-light-surface-container-low border-2 border-light-outline font-body text-body-md">Own PR validation, defect prioritization, and final regression sign-off.
+Partner with developers on Chorus collaboration and access-control workflows.
+Translate workflow failures into actionable root-cause specs.</textarea>
+            </div>
+          </div>
+
+          <!-- Track B: AI & Tech Editor -->
+          <div class="col-span-6 brutal-box p-6 bg-light-surface-container-lowest border-2 border-light-outline flex flex-col gap-4">
+            <span data-design-text-token="label-md" class="self-start px-2 py-0.5 bg-light-primary text-light-on-primary font-label text-label-md uppercase">TRACK B // AI &amp; TECH</span>
+            <div class="flex flex-col gap-1.5">
+              <label for="edit-tech-title" data-design-text-token="label-md" class="font-label text-label-md uppercase">Flagship Project</label>
+              <input id="edit-tech-title" type="text" value="NeuroLog — Full-Stack Systems" class="w-full px-3 py-2 bg-light-surface-container-low border-2 border-light-outline font-body text-body-md">
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <label for="edit-tech-summary" data-design-text-token="label-md" class="font-label text-label-md uppercase">Architecture &amp; Stack</label>
+              <textarea id="edit-tech-summary" rows="4" class="w-full px-3 py-2 bg-light-surface-container-low border-2 border-light-outline font-body text-body-md">Next.js, TypeScript, Prisma ORM, SQLite, bcrypt + signed JWT cookies, Vitest + Playwright E2E suites, and Recharts analytics.</textarea>
+            </div>
+          </div>
+
+          <!-- Headshot & Visual Identity Control -->
+          <div class="col-span-6 brutal-box p-6 bg-light-surface-container-lowest border-2 border-light-outline flex flex-col justify-between gap-4">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="px-2 py-0.5 bg-light-secondary-container text-light-on-secondary-container border border-light-outline font-label text-label-md uppercase">HERO PORTRAIT</span>
+              <button id="headshot-toggle-btn" type="button" onclick="toggleHeadshot()" class="brutal-btn px-3 py-1 bg-light-primary-container text-light-on-primary-container border-2 border-light-outline font-label text-label-md uppercase">
+                Headshot: ON
+              </button>
+            </div>
+            <div class="flex items-center gap-4">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrASlrPZOairwDU2MiQxOo4CABLbmsTm8UTW0NdHG6CBOzQx8QEkt3h-hTVuOkOL8_uihyEC_sAXNeW1AIm-Zp4hYlyDYN4o3Y9W0jyAUT_ZtYSXgDKXCb0IA-WnxIqwF4QlW2q-j0Ixoga3s_HQb9tQO0ohVrRlWWzOpOsjZ9JOicK3NY3y6_iT721ElbRHjlvdAi3dpkFERP3gW1YX6AP4Y38iEbwvSGfemdzjtp9OlQNcN4INgEnh0HI" alt="Current portfolio headshot" class="w-20 h-20 object-cover object-center border-2 border-light-outline grayscale contrast-125 shrink-0">
+              <div class="flex flex-col gap-2">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Brutalist monochrome framing keeps your portrait sharp without softening the layout.</p>
+                <label for="admin-headshot-upload" class="brutal-btn self-start px-3 py-1.5 bg-light-surface-container-lowest text-light-primary border-2 border-light-outline font-label text-label-md uppercase cursor-pointer">
+                  Upload New Photo
+                </label>
+                <input id="admin-headshot-upload" type="file" accept="image/*" class="hidden">
+              </div>
+            </div>
+          </div>
+
+          <!-- PPT Case Studies Manager -->
+          <div class="col-span-6 brutal-box p-6 bg-light-surface-container-lowest border-2 border-light-outline flex flex-col gap-4">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="px-2 py-0.5 bg-light-primary-container text-light-on-primary-container border border-light-outline font-label text-label-md uppercase">PPT CASE STUDIES</span>
+              <label for="admin-ppt-upload" class="brutal-btn px-3 py-1 bg-light-primary text-light-on-primary border-2 border-light-outline font-label text-label-md uppercase cursor-pointer">
+                + Add Deck
+              </label>
+              <input id="admin-ppt-upload" type="file" accept=".ppt,.pptx,.pdf" multiple class="hidden" onchange="adminAddDeck(event)">
+            </div>
+            <div id="admin-deck-list" class="flex flex-col gap-2">
+              <div class="p-2.5 bg-light-surface-container-low border-2 border-light-outline flex items-center justify-between gap-2">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Chorus Access-Control &amp; Release Triage (MGMT)</span>
+                <button type="button" onclick="this.parentElement.remove()" class="font-label text-label-md text-light-error hover:underline uppercase">Remove</button>
+              </div>
+              <div class="p-2.5 bg-light-surface-container-low border-2 border-light-outline flex items-center justify-between gap-2">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">AI-Assisted Dev &amp; Automated QA (AI TECH)</span>
+                <button type="button" onclick="this.parentElement.remove()" class="font-label text-label-md text-light-error hover:underline uppercase">Remove</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Credentials & Links Editor -->
+          <div class="col-span-12 brutal-box p-6 bg-light-surface-container-lowest border-2 border-light-outline flex flex-col gap-4">
+            <span data-design-text-token="label-md" class="self-start px-2 py-0.5 bg-light-inverse-surface text-light-inverse-on-surface font-label text-label-md uppercase">CREDENTIALS &amp; CONTACT</span>
+            <div class="grid grid-cols-3 gap-4">
+              <div class="flex flex-col gap-1">
+                <label for="edit-leetcode" data-design-text-token="label-md" class="font-label text-label-md uppercase">LeetCode Solved</label>
+                <input id="edit-leetcode" type="text" value="244" class="w-full px-3 py-2 bg-light-surface-container-low border-2 border-light-outline font-label text-body-md tabular-nums">
+              </div>
+              <div class="flex flex-col gap-1">
+                <label for="edit-email" data-design-text-token="label-md" class="font-label text-label-md uppercase">Contact Email</label>
+                <input id="edit-email" type="email" value="sid78002@gmail.com" class="w-full px-3 py-2 bg-light-surface-container-low border-2 border-light-outline font-body text-body-md">
+              </div>
+              <div class="flex flex-col gap-1">
+                <label for="edit-github" data-design-text-token="label-md" class="font-label text-label-md uppercase">GitHub Repo URL</label>
+                <input id="edit-github" type="url" value="https://github.com/Sidsai/NeuroLog" class="w-full px-3 py-2 bg-light-surface-container-low border-2 border-light-outline font-body text-body-md">
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+    </main>
+
+  </div>
+
+  <script>
+    const STORAGE_KEY = 'siddharth_portfolio_cms_v1';
+    let gameEnabled = true;
+
+    function togglePassVisibility() {
+      const inp = document.getElementById('admin-password');
+      const eye = document.getElementById('pass-eye');
+      if (inp.type === 'password') {
+        inp.type = 'text';
+        eye.textContent = 'visibility_off';
+      } else {
+        inp.type = 'password';
+        eye.textContent = 'visibility';
+      }
+    }
+
+    function handleAdminLogin(e) {
+      e.preventDefault();
+      const email = document.getElementById('admin-email').value.trim();
+      const pass = document.getElementById('admin-password').value.trim();
+      const err = document.getElementById('login-error');
+      if (!email || pass.length < 4) {
+        err.hidden = false;
+        return;
+      }
+      err.hidden = true;
+      document.getElementById('admin-login-view').hidden = true;
+      document.getElementById('admin-editor-view').hidden = false;
+      document.getElementById('signout-btn').hidden = false;
+      const badge = document.getElementById('auth-status-badge');
+      badge.textContent = 'AUTHENTICATED';
+      badge.className = 'px-2.5 py-1 bg-light-primary-container text-light-on-primary-container border border-light-outline font-label text-label-md uppercase';
+      loadPortfolioState();
+    }
+
+    function lockAdmin() {
+      document.getElementById('admin-editor-view').hidden = true;
+      document.getElementById('admin-login-view').hidden = false;
+      document.getElementById('signout-btn').hidden = true;
+      const badge = document.getElementById('auth-status-badge');
+      badge.textContent = 'LOCKED';
+      badge.className = 'px-2.5 py-1 bg-light-secondary-container text-light-on-secondary-container border border-light-outline font-label text-label-md uppercase';
+    }
+
+    function renderGameToggle() {
+      const btn = document.getElementById('game-toggle-btn');
+      const label = document.getElementById('game-toggle-label');
+      const badge = document.getElementById('game-flag-badge');
+      btn.setAttribute('aria-checked', String(gameEnabled));
+      if (gameEnabled) {
+        btn.className = 'brutal-btn shrink-0 inline-flex items-center gap-3 px-5 py-3 bg-light-primary-container text-light-on-primary-container border-2 border-light-outline font-label text-label-lg uppercase';
+        label.textContent = 'Game ON';
+        badge.textContent = 'GAME: ON';
+        badge.className = 'px-2 py-0.5 bg-light-primary-container text-light-on-primary-container border border-light-outline font-label text-label-md uppercase';
+      } else {
+        btn.className = 'brutal-btn shrink-0 inline-flex items-center gap-3 px-5 py-3 bg-light-surface-container-lowest text-light-primary border-2 border-light-outline font-label text-label-lg uppercase';
+        label.textContent = 'Game OFF';
+        badge.textContent = 'GAME: OFF';
+        badge.className = 'px-2 py-0.5 bg-light-surface-container-lowest text-light-primary border border-light-outline font-label text-label-md uppercase';
+      }
+    }
+
+    function toggleGameFeature() {
+      gameEnabled = !gameEnabled;
+      renderGameToggle();
+      savePortfolioState(true);
+    }
+
+    let showHeadshot = true;
+    function toggleHeadshot() {
+      showHeadshot = !showHeadshot;
+      const btn = document.getElementById('headshot-toggle-btn');
+      btn.textContent = showHeadshot ? 'Headshot: ON' : 'Headshot: OFF';
+      btn.className = showHeadshot
+        ? 'brutal-btn px-3 py-1 bg-light-primary-container text-light-on-primary-container border-2 border-light-outline font-label text-label-md uppercase'
+        : 'brutal-btn px-3 py-1 bg-light-surface-container-lowest text-light-primary border-2 border-light-outline font-label text-label-md uppercase';
+      savePortfolioState(true);
+    }
+
+    function adminAddDeck(event) {
+      const files = Array.from(event.target.files || []);
+      const list = document.getElementById('admin-deck-list');
+      files.forEach((f) => {
+        const row = document.createElement('div');
+        row.className = 'p-2.5 bg-light-surface-container-low border-2 border-light-outline flex items-center justify-between gap-2';
+        row.innerHTML = `<span class="font-body text-body-md text-light-on-surface">${f.name}</span><button type="button" onclick="this.parentElement.remove()" class="font-label text-label-md text-light-error hover:underline uppercase">Remove</button>`;
+        list.appendChild(row);
+      });
+      event.target.value = '';
+    }
+
+    function savePortfolioState(silent) {
+      const payload = {
+        gameEnabled,
+        showHeadshot,
+        headline: document.getElementById('edit-headline').value,
+        subhead: document.getElementById('edit-subhead').value,
+        mgmtTitle: document.getElementById('edit-mgmt-title').value,
+        techTitle: document.getElementById('edit-tech-title').value
+      };
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
+      } catch (e) {}
+      if (!silent) {
+        const btn = document.getElementById('save-cms-btn').querySelector('[data-design-text-token]');
+        const prev = btn.textContent;
+        btn.textContent = 'Saved!';
+        setTimeout(() => { btn.textContent = prev; }, 1600);
+      }
+    }
+
+    function loadPortfolioState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const data = JSON.parse(raw);
+        if (typeof data.gameEnabled === 'boolean') gameEnabled = data.gameEnabled;
+        if (data.headline) document.getElementById('edit-headline').value = data.headline;
+        if (data.subhead) document.getElementById('edit-subhead').value = data.subhead;
+        if (data.mgmtTitle) document.getElementById('edit-mgmt-title').value = data.mgmtTitle;
+        if (data.techTitle) document.getElementById('edit-tech-title').value = data.techTitle;
+      } catch (e) {}
+      renderGameToggle();
+    }
+
+    function resetPortfolioDefaults() {
+      gameEnabled = true;
+      document.getElementById('edit-headline').value = 'SHIPPING CODE. LEADING RELEASES.';
+      document.getElementById('edit-subhead').value = '50% Product & Delivery Management, 50% AI & Backend Engineering.';
+      document.getElementById('edit-mgmt-title').value = 'Wipro Limited · Client: Apple Inc.';
+      document.getElementById('edit-tech-title').value = 'NeuroLog — Full-Stack Systems';
+      renderGameToggle();
+      savePortfolioState(false);
+    }
+  </script>
+
+
+</body></html>

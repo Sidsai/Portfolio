@@ -1,0 +1,594 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>G. Sai Siddharth — Product Delivery &amp; AI Engineering</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#111314',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#A62C37',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#576062',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DBE4E6',
+        'light-on-secondary-container': '#111314',
+        'light-tertiary': '#004C42',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#006659',
+        'light-on-tertiary-container': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9FA',
+        'light-on-background': '#1A1C1D',
+        'light-surface': '#F9F9FA',
+        'light-surface-dim': '#DADADB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3F4',
+        'light-surface-container': '#EEEEEF',
+        'light-surface-container-high': '#E8E8E9',
+        'light-surface-container-highest': '#E2E2E3',
+        'light-on-surface': '#1A1C1D',
+        'light-surface-variant': '#DBE4E6',
+        'light-on-surface-variant': '#2F3132',
+        'light-outline': '#111314',
+        'light-outline-variant': '#111314',
+        'light-inverse-surface': '#111314',
+        'light-inverse-on-surface': '#F1F0F2',
+        'light-inverse-primary': '#FFB3B3',
+        'dark-primary': '#FFB3B3',
+        'dark-on-primary': '#680014',
+        'dark-primary-container': '#A62C37',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#BFC8CA',
+        'dark-on-secondary': '#293234',
+        'dark-secondary-container': '#424B4C',
+        'dark-on-secondary-container': '#FFFFFF',
+        'dark-tertiary': '#86D5C5',
+        'dark-on-tertiary': '#003730',
+        'dark-tertiary-container': '#006659',
+        'dark-on-tertiary-container': '#FFFFFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121415',
+        'dark-on-background': '#E2E2E3',
+        'dark-surface': '#121415',
+        'dark-surface-dim': '#121415',
+        'dark-surface-bright': '#38393A',
+        'dark-surface-container-lowest': '#0C0E0F',
+        'dark-surface-container-low': '#1A1C1D',
+        'dark-surface-container': '#1E2021',
+        'dark-surface-container-high': '#282A2B',
+        'dark-surface-container-highest': '#333536',
+        'dark-on-surface': '#E2E2E3',
+        'dark-surface-variant': '#2F3132',
+        'dark-on-surface-variant': '#DADADB',
+        'dark-outline': '#F9F9FA',
+        'dark-outline-variant': '#F9F9FA',
+        'dark-inverse-surface': '#E2E2E3',
+        'dark-inverse-on-surface': '#111314',
+        'dark-inverse-primary': '#A62C37',
+      },
+      borderRadius: {
+        'sm': '0px',
+        'DEFAULT': '0px',
+        'md': '0px',
+        'lg': '0px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'section-mobile': '32px',
+        'page-margin': '24px',
+        'page-margin-mobile': '16px',
+      },
+      fontFamily: {
+        'display': ['"Climate Crisis"', 'sans-serif'],
+        'headline': ['"Geist"', 'sans-serif'],
+        'title': ['"Geist"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '180ms',
+        'surface-exit': '120ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-exit': 'ease-in',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Climate+Crisis&amp;family=Geist+Mono:wght@400;500;600;700&amp;family=Geist:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .brutal-box { box-shadow: 4px 4px 0 0 #111314; }
+    .brutal-btn {
+      box-shadow: 3px 3px 0 0 #111314;
+      transition: transform 120ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 120ms cubic-bezier(0.22, 1, 0.36, 1), background-color 120ms ease;
+    }
+    .brutal-btn:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 0 #111314; }
+    @keyframes ticketIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+    .ticket-enter { animation: ticketIn 180ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Brutalist Top Bar -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b-2 border-light-outline">
+      <div class="max-w-6xl mx-auto px-page-margin py-3.5 flex items-center justify-between gap-6">
+        <div class="flex items-center gap-3">
+          <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Available for Management and AI Engineering roles" class="inline-block w-3 h-3 rounded-full bg-light-primary-container border-2 border-light-outline"></span>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary uppercase tracking-tight">G. SAI SIDDHARTH</span>
+          <span data-design-text-token="label-md" class="px-2 py-0.5 bg-light-primary-container text-light-on-primary-container border border-light-outline font-label text-label-md">BLR / IN</span>
+        </div>
+
+        <nav aria-label="Primary sections" class="flex items-center gap-6">
+          <a href="#dual-track" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface hover:underline uppercase">Mgmt + Tech</a>
+          <a href="#triage-game" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface hover:underline uppercase">Triage Game</a>
+          <a href="#case-studies" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface hover:underline uppercase">PPT Decks</a>
+          <a href="#stack" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface hover:underline uppercase">Stack</a>
+        </nav>
+
+        <button id="copy-email-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="copyEmail(this)" class="brutal-btn inline-flex items-center justify-center gap-2 px-4 py-2 bg-light-primary-container text-light-on-primary-container border-2 border-light-outline font-label text-label-lg uppercase">
+          <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">content_copy</span>
+          <span data-design-text-token="label-lg">Copy Email</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-6xl w-full mx-auto px-page-margin py-section flex flex-col gap-section">
+
+      <!-- Raw Brutalist Hero Masthead -->
+      <section class="brutal-box bg-light-surface-container-lowest border-2 border-light-outline flex flex-col">
+        <div class="p-8 border-b-2 border-light-outline grid grid-cols-12 gap-8 items-center">
+          <div class="col-span-8 flex flex-col gap-4">
+            <div class="flex flex-wrap items-center gap-3">
+              <span data-design-text-token="label-md" class="px-2.5 py-1 bg-light-primary-container text-light-on-primary-container font-label text-label-md uppercase">
+                APM + AI SYSTEMS
+              </span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant uppercase">
+                SHIPPING CODE. LEADING RELEASES.
+              </span>
+            </div>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg text-light-primary uppercase text-balance">
+              G. SAI SIDDHARTH
+            </h1>
+
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+              50% Product &amp; Delivery Management, 50% AI &amp; Backend Engineering. Building full-stack TypeScript systems and automated API pipelines while owning defect triage, PR governance, and release sign-off for Apple Inc.’s Chorus platform at Wipro.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-4 pt-1">
+              <a href="#case-studies" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="brutal-btn inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-light-primary-container text-light-on-primary-container border-2 border-light-outline font-label text-label-lg uppercase">
+                <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">folder_open</span>
+                <span data-design-text-token="label-lg">View Case Studies</span>
+              </a>
+
+              <a href="https://github.com/Sidsai/NeuroLog" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="brutal-btn inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-light-surface-container-lowest text-light-primary border-2 border-light-outline font-label text-label-lg uppercase">
+                <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">code</span>
+                <span data-design-text-token="label-lg">GitHub / NeuroLog</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Brutalist Headshot Frame -->
+          <div id="hero-headshot-frame" class="col-span-4 brutal-box bg-light-surface-container-low border-2 border-light-outline flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrASlrPZOairwDU2MiQxOo4CABLbmsTm8UTW0NdHG6CBOzQx8QEkt3h-hTVuOkOL8_uihyEC_sAXNeW1AIm-Zp4hYlyDYN4o3Y9W0jyAUT_ZtYSXgDKXCb0IA-WnxIqwF4QlW2q-j0Ixoga3s_HQb9tQO0ohVrRlWWzOpOsjZ9JOicK3NY3y6_iT721ElbRHjlvdAi3dpkFERP3gW1YX6AP4Y38iEbwvSGfemdzjtp9OlQNcN4INgEnh0HI" alt="Portrait of G. Sai Siddharth" class="w-full h-64 object-contain bg-light-surface-container-lowest grayscale contrast-125">
+            <div class="px-3 py-2 bg-light-inverse-surface text-light-inverse-on-surface border-t-2 border-light-outline flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase">SIDDHARTH // BLR</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase">IMG_01</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Brutalist Ticker Bar -->
+        <div class="bg-light-inverse-surface text-light-inverse-on-surface px-8 py-3 grid grid-cols-4 gap-4">
+          <div class="flex items-center gap-2">
+            <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">244 LEETCODE</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span data-design-text-token="label-md" class="font-label text-label-md">APPLE INC. CHORUS QA</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span data-design-text-token="label-md" class="font-label text-label-md">GEMINI + COPILOT CERTS</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span data-design-text-token="label-md" class="font-label text-label-md">8 NEUROLOG TRACKS</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 50/50 Balanced Dual-Track Split: Management vs Tech -->
+      <section id="dual-track" class="grid grid-cols-2 gap-gutter-lg items-stretch">
+        <!-- LEFT 50%: MANAGEMENT & PRODUCT DELIVERY -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="brutal-box h-full bg-light-surface-container-lowest border-2 border-light-outline flex flex-col justify-between">
+          <div class="p-6 flex flex-col gap-5">
+            <header class="flex items-center justify-between gap-3 pb-4 border-b-2 border-light-outline">
+              <span data-design-text-token="label-md" class="px-2.5 py-1 bg-light-primary-container text-light-on-primary-container border border-light-outline font-label text-label-md uppercase">
+                TRACK A // MANAGEMENT &amp; DELIVERY
+              </span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">2025–PRESENT</span>
+            </header>
+
+            <div class="flex flex-col gap-1">
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface uppercase">
+                Wipro Limited · Client: Apple Inc.
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                QA Engineer &amp; Release Sign-Off Owner for the Chorus enterprise collaboration platform.
+              </p>
+            </div>
+
+            <ul class="flex flex-col gap-4">
+              <li class="p-3.5 bg-light-surface-container-low border-2 border-light-outline flex items-start gap-3">
+                <span class="material-symbols-outlined text-title-md text-light-primary mt-0.5 shrink-0" aria-hidden="true">verified</span>
+                <div class="flex flex-col gap-0.5">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Release Sign-Off &amp; PR Governance</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Own pull-request validation, defect prioritization, fix verification, and final regression sign-off.</span>
+                </div>
+              </li>
+              <li class="p-3.5 bg-light-surface-container-low border-2 border-light-outline flex items-start gap-3">
+                <span class="material-symbols-outlined text-title-md text-light-primary mt-0.5 shrink-0" aria-hidden="true">groups</span>
+                <div class="flex flex-col gap-0.5">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Cross-Functional Product Ownership</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Partner with developers on document creation, real-time collaboration, and access-control workflows.</span>
+                </div>
+              </li>
+              <li class="p-3.5 bg-light-surface-container-low border-2 border-light-outline flex items-start gap-3">
+                <span class="material-symbols-outlined text-title-md text-light-primary mt-0.5 shrink-0" aria-hidden="true">assignment</span>
+                <div class="flex flex-col gap-0.5">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Defect Triage &amp; Risk Mitigation</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Translate ambiguous workflow failures into actionable root-cause specs for engineering sprints.</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <footer class="px-6 py-4 bg-light-surface-container-low border-t-2 border-light-outline flex items-center justify-between">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">APM · PM · DELIVERY LEAD</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">SIGN-OFF OWNER</span>
+          </footer>
+        </article>
+
+        <!-- RIGHT 50%: AI & BACKEND ENGINEERING -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="brutal-box h-full bg-light-surface-container-lowest border-2 border-light-outline flex flex-col justify-between">
+          <div class="p-6 flex flex-col gap-5">
+            <header class="flex items-center justify-between gap-3 pb-4 border-b-2 border-light-outline">
+              <span data-design-text-token="label-md" class="px-2.5 py-1 bg-light-primary text-light-on-primary font-label text-label-md uppercase">
+                TRACK B // AI &amp; BACKEND TECH
+              </span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">ACTIVE DEV</span>
+            </header>
+
+            <div class="flex flex-col gap-1">
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface uppercase">
+                NeuroLog — Full-Stack Systems
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Independent TypeScript, Prisma, and SQLite app tracking 8 neuroplasticity categories with full test coverage.
+              </p>
+            </div>
+
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA0Trfn5ZZR0GZJqUtOv7ZlGuArZrwe9740iV2PvOVowNehAQOphO5qscE5GQXy1qqNfP4e50mwan5OZb3H8xla2PUYT5ewHsTr59gqurpLNQ1bAerdSHTYCO1XWAqWmiAzE6DQKh-7qpY4gaPHILkIVuCmqfs2EQZwMJF_lwHy9evXhHS_r9BshqH6KaoN581eSBf-4C2j6P64tGhShAQs-N9lnh0MlBaY1JQb55gG7grcT-79xT1YDiI" alt="NeuroLog habit streak and 30-day effort trend visualization" class="w-full h-44 object-cover border-2 border-light-outline">
+
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Engineered bcrypt password hashing, signed JWT cookie auth, automated Prisma migrations, isolated test DBs, Vitest + Playwright E2E suites, and Recharts 30-day effort analytics.
+            </p>
+
+            <div class="flex flex-wrap gap-2">
+              <span data-design-text-token="label-md" class="px-2 py-0.5 bg-light-surface-container-low border border-light-outline font-label text-label-md">NEXT.JS</span>
+              <span data-design-text-token="label-md" class="px-2 py-0.5 bg-light-surface-container-low border border-light-outline font-label text-label-md">TYPESCRIPT</span>
+              <span data-design-text-token="label-md" class="px-2 py-0.5 bg-light-surface-container-low border border-light-outline font-label text-label-md">PRISMA</span>
+              <span data-design-text-token="label-md" class="px-2 py-0.5 bg-light-surface-container-low border border-light-outline font-label text-label-md">PLAYWRIGHT</span>
+              <span data-design-text-token="label-md" class="px-2 py-0.5 bg-light-surface-container-low border border-light-outline font-label text-label-md">REST ASSURED</span>
+            </div>
+          </div>
+
+          <footer class="px-6 py-4 bg-light-surface-container-low border-t-2 border-light-outline flex items-center justify-between">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">github.com/Sidsai/NeuroLog</span>
+            <a href="https://github.com/Sidsai/NeuroLog" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary hover:underline uppercase">
+              <span data-design-text-token="label-lg">Inspect Repo</span>
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">arrow_outward</span>
+            </a>
+          </footer>
+        </article>
+      </section>
+
+      <!-- Brutalist Micro-Game: Release Triage -->
+      <section id="triage-game" class="brutal-box p-6 bg-light-primary-container border-2 border-light-outline grid grid-cols-12 gap-gutter-lg items-center">
+        <div class="col-span-5 flex flex-col gap-3">
+          <div class="flex items-center gap-2">
+            <span data-design-text-token="label-md" class="px-2 py-0.5 bg-light-primary text-light-on-primary font-label text-label-md uppercase">INTERACTIVE GAME</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-primary-container uppercase">KEYS: S / B</span>
+          </div>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-primary-container uppercase">
+            SHIP OR BLOCK?
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container text-pretty">
+            Where management judgment meets technical rigor. Triage 6 incoming PRs, auth checks, and AI pipeline gates.
+          </p>
+          <div class="flex items-center gap-6 pt-1">
+            <div class="px-3 py-2 bg-light-surface-container-lowest border-2 border-light-outline flex flex-col">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">SCORE</span>
+              <span id="game-score" data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary tabular-nums">0 / 6</span>
+            </div>
+            <div class="px-3 py-2 bg-light-surface-container-lowest border-2 border-light-outline flex flex-col">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">TICKET</span>
+              <span id="game-progress" data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary tabular-nums">1 of 6</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-span-7">
+          <div id="game-card" class="ticket-enter brutal-box p-6 bg-light-surface-container-lowest border-2 border-light-outline flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-2">
+              <span id="ticket-tag" data-design-text-token="label-md" class="self-start px-2 py-0.5 bg-light-inverse-surface text-light-inverse-on-surface font-label text-label-md">AUTH · PR #412</span>
+              <h3 id="ticket-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">JWT cookie missing HttpOnly flag on /api/session</h3>
+              <p id="ticket-detail" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Unit tests pass, but client-side scripts can read the auth token via document.cookie.</p>
+            </div>
+
+            <div id="ticket-feedback" hidden class="px-3.5 py-2.5 bg-light-surface-container-low border-2 border-light-outline">
+              <span id="ticket-feedback-text" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface font-medium"></span>
+            </div>
+
+            <div id="game-controls" class="flex items-center justify-between gap-3 pt-3 border-t-2 border-light-outline">
+              <div class="flex items-center gap-3">
+                <button type="button" onclick="answerTriage(&#39;block&#39;)" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="brutal-btn inline-flex items-center justify-center gap-2 px-4 py-2 bg-light-surface-container-lowest text-light-error border-2 border-light-outline font-label text-label-lg uppercase hover:bg-light-error-container">
+                  <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">block</span>
+                  <span data-design-text-token="label-lg">Block (B)</span>
+                </button>
+                <button type="button" onclick="answerTriage(&#39;ship&#39;)" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="brutal-btn inline-flex items-center justify-center gap-2 px-4 py-2 bg-light-primary text-light-on-primary border-2 border-light-outline font-label text-label-lg uppercase">
+                  <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">rocket_launch</span>
+                  <span data-design-text-token="label-lg">Ship (S)</span>
+                </button>
+              </div>
+              <button type="button" onclick="resetTriage()" class="font-label text-label-md text-light-on-surface hover:underline uppercase">
+                Reset
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Balanced PPT Case Studies Section -->
+      <section id="case-studies" class="flex flex-col gap-gutter-lg">
+        <div class="flex items-end justify-between gap-4 pb-3 border-b-2 border-light-outline">
+          <div class="flex flex-col gap-1">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant uppercase">CASE STUDIES // PRESENTATION ARCHIVE</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface uppercase">Presentation Decks</h2>
+          </div>
+          <div class="flex items-center gap-3">
+            <span id="deck-count-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center px-3 py-1 bg-light-surface-container-lowest border-2 border-light-outline font-label text-label-md tabular-nums">
+              <span data-design-text-token="label-md">2 DECKS</span>
+            </span>
+          </div>
+        </div>
+
+        <div id="ppt-deck-grid" class="grid grid-cols-2 gap-gutter-lg items-stretch">
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="brutal-box h-full flex flex-col justify-between gap-4 p-6 bg-light-surface-container-lowest border-2 border-light-outline">
+            <div class="flex flex-col gap-3">
+              <span data-design-text-token="label-md" class="self-start px-2 py-0.5 bg-light-primary-container text-light-on-primary-container border border-light-outline font-label text-label-md uppercase">MANAGEMENT DECK</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Chorus Access-Control &amp; Release Triage</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Product trade-offs, stakeholder handoff protocols, and regression sign-off metrics.
+              </p>
+            </div>
+            <footer class="pt-3 border-t-2 border-light-outline flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant uppercase">14 SLIDES · .PPTX</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary uppercase">PUBLISHED</span>
+            </footer>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="brutal-box h-full flex flex-col justify-between gap-4 p-6 bg-light-surface-container-lowest border-2 border-light-outline">
+            <div class="flex flex-col gap-3">
+              <span data-design-text-token="label-md" class="self-start px-2 py-0.5 bg-light-primary text-light-on-primary font-label text-label-md uppercase">AI TECH DECK</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">AI-Assisted Dev &amp; Automated QA</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Codex, Claude Code, and Gemini workflows paired with Playwright E2E test gates.
+              </p>
+            </div>
+            <footer class="pt-3 border-t-2 border-light-outline flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant uppercase">18 SLIDES · .PPTX</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary uppercase">PUBLISHED</span>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- Stack & Credentials -->
+      <section id="stack" class="grid grid-cols-3 gap-gutter-lg items-stretch">
+        <div class="brutal-box h-full p-6 bg-light-surface-container-lowest border-2 border-light-outline flex flex-col gap-3">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant uppercase">01 // AI &amp; CERTS</span>
+          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">AI Engineering</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Codex, Claude Code, Antigravity. Certified in GitHub Copilot, Gemini Enterprise, and Build with Gemini.
+          </p>
+        </div>
+
+        <div class="brutal-box h-full p-6 bg-light-surface-container-lowest border-2 border-light-outline flex flex-col gap-3">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant uppercase">02 // BACKEND &amp; QA</span>
+          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Core Systems</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Java, TypeScript, Python 3, Next.js, Prisma ORM, MySQL, SQLite, Rest Assured, Playwright, Vitest, BDD Cucumber.
+          </p>
+        </div>
+
+        <div class="brutal-box h-full p-6 bg-light-surface-container-lowest border-2 border-light-outline flex flex-col gap-3">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant uppercase">03 // EDUCATION</span>
+          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">B.Tech CSE</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Chandigarh Group of Colleges (2020–2024 · 7.65 GPA). Golang Intern at Saadruso. English, Hindi, Telugu.
+          </p>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Brutalist Footer -->
+    <footer class="border-t-2 border-light-outline bg-light-inverse-surface text-light-inverse-on-surface">
+      <div class="max-w-6xl mx-auto px-page-margin py-6 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-4">
+          <span data-design-text-token="title-md" class="font-title text-title-md uppercase">G. SAI SIDDHARTH</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">sid78002@gmail.com · +91 8874961990</span>
+        </div>
+        <div class="flex items-center gap-6">
+          <a href="https://linkedin.com/in/g-saisiddharth-aa771b240" target="_blank" rel="noopener noreferrer" data-design-text-token="label-lg" class="font-label text-label-lg hover:underline uppercase">LinkedIn</a>
+          <a href="https://github.com/Sidsai/NeuroLog" target="_blank" rel="noopener noreferrer" data-design-text-token="label-lg" class="font-label text-label-lg hover:underline uppercase">GitHub</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    function copyEmail(btn) {
+      const label = btn.querySelector('[data-design-text-token]');
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText('sid78002@gmail.com').catch(() => {});
+      }
+      const prev = label.textContent;
+      label.textContent = 'COPIED';
+      setTimeout(() => { label.textContent = prev; }, 1600);
+    }
+
+    const triageTickets = [
+      { tag: 'AUTH · PR #412', title: 'JWT cookie missing HttpOnly flag on /api/session', detail: 'Unit tests pass, but client-side scripts can read the auth token via document.cookie.', answer: 'block', why: 'Blocked: Exposing JWTs to JS creates an XSS token-theft vector.' },
+      { tag: 'E2E · NEUROLOG', title: 'Playwright suite green across all 8 habit tracks', detail: 'Isolated SQLite seed, bcrypt login, and Recharts 30-day trend verified in CI.', answer: 'ship', why: 'Shipped: Full-stack auth and isolated DB assertions passed cleanly.' },
+      { tag: 'CHORUS · ACCESS', title: 'Revoked collaborator still sees cached doc diff', detail: 'Rest Assured check caught stale read access for 45s after permission removal.', answer: 'block', why: 'Blocked: Access-control revocation must invalidate reads immediately.' },
+      { tag: 'AI PIPELINE · GEMINI', title: 'Structured JSON output validated at 180ms p95', detail: 'Schema guardrails + fallback retry verified against 200 synthetic edge prompts.', answer: 'ship', why: 'Shipped: Deterministic schema validation and latency budget both met.' },
+      { tag: 'PRISMA · MIGRATION', title: 'Destructive column drop without backup step', detail: 'Schema diff drops legacy streak_count column directly in prod migration.', answer: 'block', why: 'Blocked: Requires two-step expand-and-contract migration to protect data.' },
+      { tag: 'RELEASE · SIGN-OFF', title: 'Zero P1/P2 defects open; rollback script tested', detail: 'All API regression checks and stakeholder sign-off notes attached to release.', answer: 'ship', why: 'Shipped: Clean regression gate and verified rollback readiness.' }
+    ];
+
+    let triageIdx = 0, triageScore = 0, triageLocked = false;
+
+    function renderTriage() {
+      const card = document.getElementById('game-card');
+      const scoreEl = document.getElementById('game-score');
+      const progEl = document.getElementById('game-progress');
+      const feedbackEl = document.getElementById('ticket-feedback');
+      const controlsEl = document.getElementById('game-controls');
+
+      scoreEl.textContent = `${triageScore} / ${triageTickets.length}`;
+      feedbackEl.hidden = true;
+      card.classList.remove('ticket-enter');
+      void card.offsetWidth;
+      card.classList.add('ticket-enter');
+
+      if (triageIdx >= triageTickets.length) {
+        progEl.textContent = 'DONE';
+        document.getElementById('ticket-tag').textContent = 'SPRINT SUMMARY';
+        document.getElementById('ticket-title').textContent =
+          triageScore >= 5 ? `Principal Release Lead — ${triageScore}/6` : `Release Reviewer — ${triageScore}/6`;
+        document.getElementById('ticket-detail').textContent =
+          triageScore >= 5 ? 'Sharp instincts. Caught the auth & schema traps while shipping clean builds.' : 'Good run. Ready for another sprint?';
+        controlsEl.innerHTML = `<button type="button" onclick="resetTriage()" class="brutal-btn inline-flex items-center justify-center gap-2 px-4 py-2 bg-light-primary text-light-on-primary border-2 border-light-outline font-label text-label-lg uppercase"><span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">replay</span><span>Replay Sprint</span></button>`;
+        return;
+      }
+
+      const t = triageTickets[triageIdx];
+      progEl.textContent = `${triageIdx + 1} of ${triageTickets.length}`;
+      document.getElementById('ticket-tag').textContent = t.tag;
+      document.getElementById('ticket-title').textContent = t.title;
+      document.getElementById('ticket-detail').textContent = t.detail;
+    }
+
+    function answerTriage(choice) {
+      if (triageLocked || triageIdx >= triageTickets.length) return;
+      triageLocked = true;
+      const t = triageTickets[triageIdx];
+      const correct = choice === t.answer;
+      if (correct) triageScore += 1;
+
+      const feedbackEl = document.getElementById('ticket-feedback');
+      const feedbackText = document.getElementById('ticket-feedback-text');
+      feedbackEl.hidden = false;
+      feedbackText.textContent = `${correct ? 'CORRECT.' : 'MISSED.'} ${t.why}`;
+      document.getElementById('game-score').textContent = `${triageScore} / ${triageTickets.length}`;
+
+      setTimeout(() => { triageIdx += 1; triageLocked = false; renderTriage(); }, 1050);
+    }
+
+    function resetTriage() {
+      triageIdx = 0; triageScore = 0; triageLocked = false;
+      document.getElementById('game-controls').innerHTML = `
+        <div class="flex items-center gap-3">
+          <button type="button" onclick="answerTriage('block')" class="brutal-btn inline-flex items-center justify-center gap-2 px-4 py-2 bg-light-surface-container-lowest text-light-error border-2 border-light-outline font-label text-label-lg uppercase hover:bg-light-error-container"><span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">block</span><span>Block (B)</span></button>
+          <button type="button" onclick="answerTriage('ship')" class="brutal-btn inline-flex items-center justify-center gap-2 px-4 py-2 bg-light-primary text-light-on-primary border-2 border-light-outline font-label text-label-lg uppercase"><span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">rocket_launch</span><span>Ship (S)</span></button>
+        </div>
+        <button type="button" onclick="resetTriage()" class="font-label text-label-md text-light-on-surface hover:underline uppercase">Reset</button>
+      `;
+      renderTriage();
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+      if (e.key === 's' || e.key === 'S') answerTriage('ship');
+      if (e.key === 'b' || e.key === 'B') answerTriage('block');
+    });
+
+    (function syncFromAdmin() {
+      try {
+        const raw = localStorage.getItem('siddharth_portfolio_cms_v1');
+        if (!raw) return;
+        const data = JSON.parse(raw);
+        if (data.gameEnabled === false) {
+          const gameSec = document.getElementById('triage-game');
+          if (gameSec) gameSec.hidden = true;
+        }
+        if (data.headline) {
+          const h1 = document.querySelector('h1');
+          if (h1) h1.textContent = data.headline;
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+
+</body></html>
