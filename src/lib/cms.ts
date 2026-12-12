@@ -47,14 +47,18 @@ export interface PortfolioCmsState {
   headshotUrl: string;
   projectImageUrl: string;
   headline: string;
+  heroBadge: string;
+  locationBadge: string;
   kicker: string;
   subhead: string;
+  tickerItems: string[];
   experiences: ExperienceItem[];
   projects: ProjectItem[];
   stackCards: StackCardItem[];
-  leetcodeCount: string;
   email: string;
+  phone: string;
   githubUrl: string;
+  linkedinUrl: string;
   decks: PresentationDeck[];
 }
 
@@ -68,9 +72,17 @@ export const DEFAULT_CMS_STATE: PortfolioCmsState = {
     'https://lh3.googleusercontent.com/aida/ALJJyrASlrPZOairwDU2MiQxOo4CABLbmsTm8UTW0NdHG6CBOzQx8QEkt3h-hTVuOkOL8_uihyEC_sAXNeW1AIm-Zp4hYlyDYN4o3Y9W0jyAUT_ZtYSXgDKXCb0IA-WnxIqwF4QlW2q-j0Ixoga3s_HQb9tQO0ohVrRlWWzOpOsjZ9JOicK3NY3y6_iT721ElbRHjlvdAi3dpkFERP3gW1YX6AP4Y38iEbwvSGfemdzjtp9OlQNcN4INgEnh0HI',
   projectImageUrl: '',
   headline: 'G. SAI SIDDHARTH',
+  heroBadge: 'APM + AI SYSTEMS',
+  locationBadge: 'BLR / IN',
   kicker: 'SHIPPING CODE. LEADING RELEASES.',
   subhead:
     '50% Product & Delivery Management, 50% AI & Backend Engineering. Building full-stack TypeScript systems and automated API pipelines while owning defect triage, PR governance, and release sign-off for Apple Inc.’s Chorus platform at Wipro.',
+  tickerItems: [
+    '244 LEETCODE',
+    'APPLE INC. CHORUS QA',
+    'GEMINI + COPILOT CERTS',
+    '8 NEUROLOG TRACKS',
+  ],
   experiences: [
     {
       id: 'exp-wipro-apple',
@@ -129,9 +141,10 @@ export const DEFAULT_CMS_STATE: PortfolioCmsState = {
       ],
     },
   ],
-  leetcodeCount: '244',
   email: 'sid78002@gmail.com',
+  phone: '+91 8874961990',
   githubUrl: 'https://github.com/Sidsai/NeuroLog',
+  linkedinUrl: 'https://linkedin.com/in/g-saisiddharth-aa771b240',
   decks: [
     {
       id: 'deck-chorus',
@@ -229,6 +242,9 @@ export function loadCmsState(): PortfolioCmsState {
     return {
       ...structuredClone(DEFAULT_CMS_STATE),
       ...parsed,
+      tickerItems: Array.isArray(parsed.tickerItems)
+        ? parsed.tickerItems
+        : structuredClone(DEFAULT_CMS_STATE.tickerItems),
       experiences: Array.isArray(parsed.experiences)
         ? parsed.experiences
         : structuredClone(DEFAULT_CMS_STATE.experiences),
@@ -238,10 +254,9 @@ export function loadCmsState(): PortfolioCmsState {
       stackCards: Array.isArray(parsed.stackCards)
         ? parsed.stackCards
         : structuredClone(DEFAULT_CMS_STATE.stackCards),
-      decks:
-        Array.isArray(parsed.decks) && parsed.decks.length > 0
-          ? parsed.decks
-          : structuredClone(DEFAULT_CMS_STATE.decks),
+      decks: Array.isArray(parsed.decks)
+        ? parsed.decks
+        : structuredClone(DEFAULT_CMS_STATE.decks),
     };
   } catch {
     return structuredClone(DEFAULT_CMS_STATE);

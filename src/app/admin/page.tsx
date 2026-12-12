@@ -497,7 +497,7 @@ export default function AdminPage() {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div className="flex flex-col gap-1.5">
                     <label htmlFor="edit-headline" className="font-label text-label-md uppercase">
-                      Display Headline
+                      Display Name / Headline
                     </label>
                     <input
                       id="edit-headline"
@@ -519,6 +519,30 @@ export default function AdminPage() {
                       className="w-full px-3 py-2 bg-light-surface-container-low border-2 border-light-outline font-body text-body-md"
                     />
                   </div>
+                  <div className="flex flex-col gap-1.5">
+                    <label htmlFor="edit-hero-badge" className="font-label text-label-md uppercase">
+                      Hero Role Badge
+                    </label>
+                    <input
+                      id="edit-hero-badge"
+                      type="text"
+                      value={cms.heroBadge}
+                      onChange={(e) => setCms({ ...cms, heroBadge: e.target.value })}
+                      className="w-full px-3 py-2 bg-light-surface-container-low border-2 border-light-outline font-label text-body-md"
+                    />
+                  </div>
+                  <div className="flex flex-col gap-1.5">
+                    <label htmlFor="edit-location-badge" className="font-label text-label-md uppercase">
+                      Location Badge (Header)
+                    </label>
+                    <input
+                      id="edit-location-badge"
+                      type="text"
+                      value={cms.locationBadge}
+                      onChange={(e) => setCms({ ...cms, locationBadge: e.target.value })}
+                      className="w-full px-3 py-2 bg-light-surface-container-low border-2 border-light-outline font-label text-body-md"
+                    />
+                  </div>
                   <div className="md:col-span-2 flex flex-col gap-1.5">
                     <label htmlFor="edit-subhead" className="font-label text-label-md uppercase">
                       Role Split Tagline &amp; Bio
@@ -531,6 +555,61 @@ export default function AdminPage() {
                       className="w-full px-3 py-2 bg-light-surface-container-low border-2 border-light-outline font-body text-body-md"
                     />
                   </div>
+                </div>
+              </div>
+
+              {/* Hero Ticker Bar Editor */}
+              <div className="col-span-12 brutal-box p-5 md:p-6 bg-light-surface-container-lowest border-2 border-light-outline flex flex-col gap-4">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <span className="px-2 py-0.5 bg-light-inverse-surface text-light-inverse-on-surface font-label text-label-md uppercase">
+                    HERO TICKER BAR
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      const next = { ...cms, tickerItems: [...cms.tickerItems, 'NEW HIGHLIGHT'] };
+                      setCms(next);
+                      handleSave(true, next);
+                    }}
+                    className="brutal-btn inline-flex items-center gap-1.5 px-3 py-1 bg-light-primary text-light-on-primary border-2 border-light-outline font-label text-label-md uppercase"
+                  >
+                    <Plus className="w-4 h-4 shrink-0" aria-hidden="true" />
+                    <span>Add Ticker Item</span>
+                  </button>
+                </div>
+                <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3">
+                  {cms.tickerItems.map((item, idx) => (
+                    <div key={idx} className="flex flex-col gap-1">
+                      <div className="flex items-center justify-between">
+                        <label className="font-label text-label-md uppercase">Item #{idx + 1}</label>
+                        {cms.tickerItems.length > 1 && (
+                          <button
+                            type="button"
+                            onClick={() => {
+                              const updated = cms.tickerItems.filter((_, i) => i !== idx);
+                              const next = { ...cms, tickerItems: updated };
+                              setCms(next);
+                              handleSave(true, next);
+                            }}
+                            className="font-label text-label-md text-light-error hover:underline uppercase"
+                          >
+                            Remove
+                          </button>
+                        )}
+                      </div>
+                      <input
+                        type="text"
+                        value={item}
+                        onChange={(e) => {
+                          const updated = cms.tickerItems.map((t, i) =>
+                            i === idx ? e.target.value : t
+                          );
+                          setCms({ ...cms, tickerItems: updated });
+                        }}
+                        className="w-full px-3 py-2 bg-light-surface-container-low border-2 border-light-outline font-label text-body-md uppercase"
+                      />
+                    </div>
+                  ))}
                 </div>
               </div>
 
@@ -806,21 +885,9 @@ export default function AdminPage() {
               {/* Credentials & Links Editor */}
               <div className="col-span-12 brutal-box p-5 md:p-6 bg-light-surface-container-lowest border-2 border-light-outline flex flex-col gap-4">
                 <span className="self-start px-2 py-0.5 bg-light-inverse-surface text-light-inverse-on-surface font-label text-label-md uppercase">
-                  CREDENTIALS &amp; CONTACT
+                  CONTACT &amp; FOOTER LINKS
                 </span>
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-                  <div className="flex flex-col gap-1">
-                    <label htmlFor="edit-leetcode" className="font-label text-label-md uppercase">
-                      LeetCode Solved
-                    </label>
-                    <input
-                      id="edit-leetcode"
-                      type="text"
-                      value={cms.leetcodeCount}
-                      onChange={(e) => setCms({ ...cms, leetcodeCount: e.target.value })}
-                      className="w-full px-3 py-2 bg-light-surface-container-low border-2 border-light-outline font-label text-body-md tabular-nums"
-                    />
-                  </div>
+                <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
                   <div className="flex flex-col gap-1">
                     <label htmlFor="edit-email" className="font-label text-label-md uppercase">
                       Contact Email
@@ -834,6 +901,18 @@ export default function AdminPage() {
                     />
                   </div>
                   <div className="flex flex-col gap-1">
+                    <label htmlFor="edit-phone" className="font-label text-label-md uppercase">
+                      Phone Number
+                    </label>
+                    <input
+                      id="edit-phone"
+                      type="text"
+                      value={cms.phone}
+                      onChange={(e) => setCms({ ...cms, phone: e.target.value })}
+                      className="w-full px-3 py-2 bg-light-surface-container-low border-2 border-light-outline font-label text-body-md tabular-nums"
+                    />
+                  </div>
+                  <div className="flex flex-col gap-1">
                     <label htmlFor="edit-github" className="font-label text-label-md uppercase">
                       GitHub URL
                     </label>
@@ -842,6 +921,18 @@ export default function AdminPage() {
                       type="url"
                       value={cms.githubUrl}
                       onChange={(e) => setCms({ ...cms, githubUrl: e.target.value })}
+                      className="w-full px-3 py-2 bg-light-surface-container-low border-2 border-light-outline font-body text-body-md"
+                    />
+                  </div>
+                  <div className="flex flex-col gap-1">
+                    <label htmlFor="edit-linkedin" className="font-label text-label-md uppercase">
+                      LinkedIn URL
+                    </label>
+                    <input
+                      id="edit-linkedin"
+                      type="url"
+                      value={cms.linkedinUrl}
+                      onChange={(e) => setCms({ ...cms, linkedinUrl: e.target.value })}
                       className="w-full px-3 py-2 bg-light-surface-container-low border-2 border-light-outline font-body text-body-md"
                     />
                   </div>
